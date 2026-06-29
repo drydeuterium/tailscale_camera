@@ -1,0 +1,22 @@
+# Gradle / Android build output
+.gradle/
+build/
+**/build/
+gradle/gradle-daemon-jvm.properties
+*.apk
+*.aab
+
+# Local machine configuration
+local.properties
+.idea/
+
+# Signing material
+*.jks
+*.keystore
+
+# OS noise
+.DS_Store
+Thumbs.db
+
+# Local source copy; app asset lives under app/src/main/res/drawable/
+/tailscale-icon-filled-256.png
